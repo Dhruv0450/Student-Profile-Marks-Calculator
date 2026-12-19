@@ -2,7 +2,6 @@
 
 A beginner-friendly command-line Python program that collects a student's profile details and marks in three subjects, then generates a formatted report with total marks and percentage.
 
-> **Day 01** of my Python practice series.
 
 ---
 
